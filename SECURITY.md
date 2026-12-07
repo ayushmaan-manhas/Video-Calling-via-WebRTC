@@ -1,6 +1,6 @@
 ## Reporting a Vulnerability
 
-You can report a vulenerability to [scientificgh@gmail.com](mailto:scientificgh@gmail.com).
+You can report a vulenerability to [ayushmaan_manhas_018@gmail.com](mailto:ayushmaan_manhas_018@gmail.com).
 
 I will respond with a patch.
 
